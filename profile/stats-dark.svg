@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Richard Dushime&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 69, Total Commits  : 2145, Total PRs: 602, Total Issues: 117, Contributed to (last year): 21</desc>
+        <desc id="descId">Total Stars Earned: 69, Total Commits  : 2146, Total PRs: 602, Total Issues: 117, Contributed to (last year): 21</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 48.22250079580826;
+        stroke-dashoffset: 48.215938523871394;
       }
     }
   
