@@ -7,8 +7,8 @@ Data Science Master’s student at the University of Messina, Italy, interested 
 
 <table align="center">
   <tr>
-    <td align="center" width="33%">Kubernetes &amp; multi-cluster orchestration intern at <a href="https://fcrlab.unime.it/"> FCRLab </a>, University of Messina</td>
-    <td align="center" width="33%">Leading the website team at <a href="https://forrt.org">FORRT</a> and a maintainer</td>
+    <td align="center" width="33%">Research intern at <a href="https://fcrlab.unime.it/"> FCRLab </a>, University of Messina</td>
+    <td align="center" width="33%">Infrastructure team at <a href="https://forrt.org">FORRT</a></td>
     <td align="center" width="33%">🗣️ <b>Languages</b><br>English · French · Swahili · Italian</td>
   </tr>
 </table>
@@ -47,7 +47,7 @@ Data Science Master’s student at the University of Messina, Italy, interested 
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="10%" valign="top">
 
 <h3 align="center">✍️ Latest Writing</h3>
 
@@ -59,17 +59,6 @@ Data Science Master’s student at the University of Messina, Italy, interested 
 <!-- BLOG-POST-LIST:END -->
 
 More on [Medium](https://medium.com/@richarddushime).
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">Publications</h3>
-
-- **Opportunities for Feedback Across the Research Cycle: Quantitative Findings of a Global Transdisciplinary Survey** — Sobolak, R., … Mudahera, D. R., et al. (2026). *MetaArXiv*. [osf.io/preprints/metaarxiv/2jasm_v1](https://osf.io/preprints/metaarxiv/2jasm_v1)
-- **How to Develop and Use Open Educational Resources** — Azevedo, F., … & Mudahera, D. R. (2025). *EdArXiv*. [doi:10.35542/osf.io/sn693_v1](https://doi.org/10.35542/osf.io/sn693_v1)
-- **The Research Software & Systems Community in Africa** — Van Heusden, P., Grobbelaar, M., & Dushime, M. R. (2024). *Zenodo*. [doi:10.5281/zenodo.12515927](https://doi.org/10.5281/zenodo.12515927)
-
-More on [Google Scholar](https://scholar.google.co.uk/citations?user=GNUUfykAAAAJ) and [my website](https://richarddushime.netlify.app).
 
 </td>
 </tr>
